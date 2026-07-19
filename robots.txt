@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nidhi-mehndi-artist.web.app/sitemap.xml

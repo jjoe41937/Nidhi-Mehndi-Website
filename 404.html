@@ -1,0 +1,631 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- ============================= -->
+    <!-- BASIC META TAGS -->
+    <!-- ============================= -->
+
+    <meta charset="UTF-8" />
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>404 - Page Not Found | Nidhi Mehndi Artist</title>
+
+    <meta
+      name="description"
+      content="The page you are looking for may have been moved, deleted or never existed. Return to our website to browse our mehndi services."
+    />
+
+    <meta name="robots" content="noindex, follow" />
+
+    <meta name="theme-color" content="#111111" />
+
+    <meta name="format-detection" content="telephone=no" />
+
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com data:; img-src 'self' data:; connect-src 'self' https://api.web3forms.com; frame-src https://www.google.com; form-action 'self' https://api.web3forms.com; upgrade-insecure-requests; block-all-mixed-content"
+    />
+
+    <link rel="canonical" href="https://nidhi-mehndi-artist.web.app/404.html" />
+
+    <!-- ============================= -->
+    <!-- FAVICON -->
+    <!-- ============================= -->
+
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+
+    <!-- ============================= -->
+    <!-- GOOGLE FONTS -->
+    <!-- ============================= -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- ============================= -->
+    <!-- FONT AWESOME -->
+    <!-- ============================= -->
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+
+    <!-- ============================= -->
+    <!-- CSS -->
+    <!-- ============================= -->
+
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- ============================= -->
+    <!-- 404 CUSTOM STYLES -->
+    <!-- ============================= -->
+
+    <style>
+      .error-404-section {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 3rem 1rem;
+        background: linear-gradient(
+          135deg,
+          #0b0b0d 0%,
+          #121214 50%,
+          #18181c 100%
+        );
+        position: relative;
+        overflow: hidden;
+      }
+
+      .error-404-section::before,
+      .error-404-section::after {
+        content: "";
+        position: absolute;
+        border-radius: 50%;
+        background: radial-gradient(
+          circle,
+          rgba(212, 175, 55, 0.1) 0%,
+          transparent 70%
+        );
+        pointer-events: none;
+      }
+
+      .error-404-section::before {
+        width: 500px;
+        height: 500px;
+        top: -150px;
+        left: -100px;
+        animation: float 8s ease-in-out infinite;
+      }
+
+      .error-404-section::after {
+        width: 400px;
+        height: 400px;
+        bottom: -100px;
+        right: -50px;
+        animation: float 10s ease-in-out infinite reverse;
+      }
+
+      .error-404-content {
+        position: relative;
+        z-index: 1;
+        text-align: center;
+        max-width: 700px;
+      }
+
+      .error-404-icon {
+        margin-bottom: 2rem;
+        animation: pulse-glow 2s ease-in-out infinite;
+      }
+
+      .error-404-icon i {
+        font-size: 5rem;
+        color: var(--primary);
+        text-shadow: 0 0 30px rgba(212, 175, 55, 0.5);
+        display: inline-block;
+      }
+
+      .error-404-number {
+        font-family: var(--heading-font);
+        font-size: clamp(4rem, 15vw, 12rem);
+        font-weight: 700;
+        background: var(--gold-gradient);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        line-height: 1;
+        margin: 0;
+        text-shadow: 0 0 50px rgba(212, 175, 55, 0.2);
+        animation: slide-in-up 0.8s ease-out;
+      }
+
+      .error-404-heading {
+        font-family: var(--heading-font);
+        font-size: clamp(1.75rem, 5vw, 2.5rem);
+        color: var(--text);
+        margin: 1.5rem 0 1rem;
+        animation: fade-in-up 0.8s ease-out 0.2s backwards;
+      }
+
+      .error-404-description {
+        font-size: clamp(1rem, 2vw, 1.125rem);
+        color: var(--text-light);
+        line-height: 1.6;
+        margin-bottom: 2.5rem;
+        animation: fade-in-up 0.8s ease-out 0.4s backwards;
+      }
+
+      .error-404-buttons {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+        justify-content: center;
+        align-items: center;
+        animation: fade-in-up 0.8s ease-out 0.6s backwards;
+      }
+
+      .error-404-buttons a {
+        min-width: 200px;
+      }
+
+      @media (min-width: 640px) {
+        .error-404-buttons {
+          flex-direction: row;
+        }
+
+        .error-404-buttons a {
+          min-width: auto;
+        }
+      }
+
+      .error-404-illustration {
+        position: absolute;
+        opacity: 0.1;
+        pointer-events: none;
+      }
+
+      .error-404-illustration.left {
+        top: 50%;
+        left: -100px;
+        font-size: 20rem;
+        transform: translateY(-50%);
+        animation: float 6s ease-in-out infinite;
+      }
+
+      .error-404-illustration.right {
+        top: 50%;
+        right: -80px;
+        font-size: 18rem;
+        transform: translateY(-50%);
+        animation: float 8s ease-in-out infinite reverse;
+      }
+
+      @keyframes pulse-glow {
+        0%,
+        100% {
+          filter: drop-shadow(0 0 20px rgba(212, 175, 55, 0.5));
+        }
+
+        50% {
+          filter: drop-shadow(0 0 40px rgba(212, 175, 55, 0.8));
+        }
+      }
+
+      @keyframes slide-in-up {
+        from {
+          opacity: 0;
+          transform: translateY(30px);
+        }
+
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes fade-in-up {
+        from {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes float {
+        0%,
+        100% {
+          transform: translateY(0px);
+        }
+
+        50% {
+          transform: translateY(-20px);
+        }
+      }
+
+      @media (max-width: 768px) {
+        .error-404-illustration.left {
+          display: none;
+        }
+
+        .error-404-illustration.right {
+          display: none;
+        }
+
+        .error-404-section::before {
+          width: 300px;
+          height: 300px;
+          top: -100px;
+          left: -80px;
+        }
+
+        .error-404-section::after {
+          width: 250px;
+          height: 250px;
+          bottom: -80px;
+          right: -40px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- ===================================== -->
+    <!-- PROGRESS BAR -->
+    <!-- ===================================== -->
+
+    <div id="progressBar" aria-hidden="true"></div>
+
+    <!-- ===================================== -->
+    <!-- HEADER -->
+    <!-- ===================================== -->
+
+    <header id="header">
+      <div class="container">
+        <nav class="navbar">
+          <!-- Logo -->
+
+          <a href="index.html" class="logo">
+            <span>Nidhi</span>
+
+            Mehndi Artist
+          </a>
+
+          <!-- Desktop Menu -->
+
+          <ul
+            class="nav-links"
+            id="primary-navigation"
+            aria-label="Primary navigation"
+          >
+            <li><a href="index.html#home">Home</a></li>
+
+            <li><a href="index.html#about">About</a></li>
+
+            <li><a href="index.html#pricing">Services</a></li>
+
+            <li><a href="index.html#gallery">Gallery</a></li>
+
+            <li><a href="index.html#reviews">Reviews</a></li>
+
+            <li><a href="index.html#faq">FAQ</a></li>
+
+            <li><a href="index.html#contact">Contact</a></li>
+          </ul>
+
+          <!-- WhatsApp Button -->
+
+          <a
+            href="https://wa.me/917014618576?text=Hello%20I%20want%20to%20book%20a%20Bridal%20Mehndi%20Appointment"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="nav-btn"
+          >
+            <i class="fab fa-whatsapp"></i>
+
+            Book Now
+          </a>
+
+          <!-- Mobile Menu -->
+
+          <button
+            class="menu-toggle"
+            type="button"
+            aria-label="Open navigation"
+            aria-expanded="false"
+            aria-controls="primary-navigation"
+          >
+            <span></span>
+
+            <span></span>
+
+            <span></span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <!-- ===================================== -->
+    <!-- 404 ERROR SECTION -->
+    <!-- ===================================== -->
+
+    <main id="main-content">
+      <section
+        class="error-404-section"
+        role="main"
+        aria-labelledby="error-heading"
+      >
+        <!-- Decorative Illustrations -->
+
+        <i
+          class="error-404-illustration left fa-solid fa-hand-sparkles"
+          aria-hidden="true"
+        ></i>
+
+        <i
+          class="error-404-illustration right fa-solid fa-flower"
+          aria-hidden="true"
+        ></i>
+
+        <!-- 404 Content -->
+
+        <div class="error-404-content">
+          <!-- Icon -->
+
+          <div class="error-404-icon">
+            <i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i>
+          </div>
+
+          <!-- 404 Number -->
+
+          <h1 class="error-404-number" aria-hidden="true">404</h1>
+
+          <!-- Heading -->
+
+          <h2 class="error-404-heading" id="error-heading">
+            Oops! Page Not Found
+          </h2>
+
+          <!-- Description -->
+
+          <p class="error-404-description">
+            The page you are looking for may have been moved, deleted or never
+            existed. Let's get you back to browsing our beautiful mehndi
+            designs.
+          </p>
+
+          <!-- Action Buttons -->
+
+          <div class="error-404-buttons">
+            <a href="index.html" class="btn btn-primary">
+              <i class="fa-solid fa-home"></i>
+
+              Back to Home
+            </a>
+
+            <a
+              href="https://wa.me/917014618576?text=Hello%20I%20want%20to%20book%20a%20Bridal%20Mehndi%20Appointment"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline"
+            >
+              <i class="fab fa-whatsapp"></i>
+
+              Book on WhatsApp
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===================================== -->
+    <!-- FOOTER -->
+    <!-- ===================================== -->
+
+    <footer class="footer">
+      <!-- Decorative Top Divider -->
+
+      <div class="footer-divider"></div>
+
+      <div class="container">
+        <div class="footer-grid">
+          <!-- Company -->
+
+          <div class="footer-column">
+            <a href="index.html" class="footer-logo">
+              <span>Nidhi</span>
+
+              Mehndi Artist
+            </a>
+
+            <p>
+              Luxury Bridal Mehndi Artist in Jaipur, creating elegant bridal,
+              Arabic and customized mehndi designs using premium natural henna.
+            </p>
+
+            <div class="footer-social">
+              <a
+                href="https://www.instagram.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram"
+              >
+                <i class="fab fa-instagram"></i>
+              </a>
+
+              <a
+                href="https://www.facebook.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Facebook"
+              >
+                <i class="fab fa-facebook-f"></i>
+              </a>
+
+              <a
+                href="https://wa.me/917014618576"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="WhatsApp"
+              >
+                <i class="fab fa-whatsapp"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Quick Links -->
+
+          <div class="footer-column">
+            <h3>Quick Links</h3>
+
+            <ul>
+              <li><a href="index.html#home">Home</a></li>
+
+              <li><a href="index.html#about">About</a></li>
+
+              <li><a href="index.html#pricing">Services</a></li>
+
+              <li><a href="index.html#gallery">Gallery</a></li>
+
+              <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+          </div>
+
+          <!-- Services -->
+
+          <div class="footer-column">
+            <h3>Our Services</h3>
+
+            <ul>
+              <li>Bridal Mehndi</li>
+
+              <li>Premium Bridal</li>
+
+              <li>Arabic Mehndi</li>
+
+              <li>Groom Mehndi</li>
+
+              <li>Festival Mehndi</li>
+
+              <li>Home Service</li>
+            </ul>
+          </div>
+
+          <!-- Legal Links -->
+
+          <div class="footer-column">
+            <h3>Legal</h3>
+
+            <ul>
+              <li><a href="privacy-policy.html">Privacy Policy</a></li>
+
+              <li><a href="terms.html">Terms & Conditions</a></li>
+
+              <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+          </div>
+
+          <!-- Contact -->
+
+          <div class="footer-column">
+            <h3>Contact</h3>
+
+            <div class="footer-contact">
+              <p>
+                <i class="fa-solid fa-phone"></i>
+
+                +91 70146 18576
+              </p>
+
+              <p>
+                <i class="fa-solid fa-location-dot"></i>
+
+                Jaipur, Rajasthan
+              </p>
+
+              <p>
+                <i class="fa-solid fa-clock"></i>
+
+                9:00 AM – 9:00 PM
+              </p>
+            </div>
+
+            <a
+              href="https://wa.me/917014618576?text=Hello%20I%20want%20to%20book%20a%20Mehndi%20Appointment"
+              class="btn btn-primary"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Book Appointment
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Copyright -->
+
+      <div class="footer-bottom">
+        <div class="container">
+          <p>© 2026 Nidhi Mehndi Artist. All Rights Reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ===================================== -->
+    <!-- FLOATING BOOKING WIDGET -->
+    <!-- ===================================== -->
+    <div class="booking-widget">
+      <div class="widget-header">
+        <i class="fa-solid fa-hand-sparkles"></i>
+
+        <span> Book Your Mehndi </span>
+      </div>
+
+      <div class="widget-body">
+        <a href="tel:+917014618576" class="widget-call">
+          <i class="fa-solid fa-phone"></i>
+
+          Call Now
+        </a>
+
+        <a
+          href="https://wa.me/917014618576"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="widget-whatsapp"
+        >
+          <i class="fab fa-whatsapp"></i>
+
+          WhatsApp
+        </a>
+      </div>
+    </div>
+
+    <!-- ===================================== -->
+    <!-- SCROLL TO TOP -->
+    <!-- ===================================== -->
+
+    <button id="scrollTop" aria-label="Back to Top">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
